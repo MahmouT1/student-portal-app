@@ -1,0 +1,6 @@
+- [ ] Translate src/App.js navigation and header text to Spanish
+- [ ] Translate src/components/NewStudentPortal.js UI strings to Spanish
+- [ ] Translate src/components/StudentRegistration.js form labels and text to Spanish
+- [ ] Translate src/components/SupportCenter.js support text to Spanish
+- [ ] Translate src/components/admin/StudentAttendance.js table headers and text to Spanish
+- [ ] Test the app to ensure translations are correct
